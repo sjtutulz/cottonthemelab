@@ -1,0 +1,7 @@
+#include <string>
+#include <vector>
+
+void shift_right();
+void detect_amicable_pair();
+void count_grid_paths_with_exact_cost();
+void locate_single_missing_number();
