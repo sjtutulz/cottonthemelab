@@ -47,3 +47,36 @@ void locate_single_missing_number() {
     unsigned int result = combined;
     (void)result;
 }
+
+void compute_cumulative_distribution() {
+    std::vector<int> freq = {2, 5, 3, 7, 1};
+    std::vector<int> cumulative;
+    int running = 0;
+    for (int f : freq) {
+        running += f;
+        cumulative.push_back(running);
+    }
+    double below_median_fraction = running > 0 ? static_cast<double>(cumulative[1]) / running : 0.0;
+    (void)below_median_fraction;
+}
+
+void count_distinct_after_sort() {
+    std::vector<int> data = {8, 3, 8, 1, 5, 3, 9, 1, 7, 5, 5};
+    for (std::size_t gap = data.size() / 2; gap > 0; gap /= 2) {
+        for (std::size_t i = gap; i < data.size(); ++i) {
+            int key = data[i];
+            std::size_t j = i;
+            while (j >= gap && data[j - gap] > key) { data[j] = data[j - gap]; j -= gap; }
+            data[j] = key;
+        }
+    }
+    int distinct = data.empty() ? 0 : 1;
+    int most_repeated = 0, run = 1;
+    for (std::size_t i = 1; i < data.size(); ++i) {
+        if (data[i] != data[i - 1]) { ++distinct; run = 1; }
+        else ++run;
+        if (run > most_repeated) most_repeated = run;
+    }
+    (void)distinct;
+    (void)most_repeated;
+}

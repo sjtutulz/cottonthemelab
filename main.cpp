@@ -1,17 +1,21 @@
 #include "brisk_canyon_ops.h"
 
 extern "C" int brisk_marble();
-extern "C" void subtle_beacon();
-extern "C" void brisk_vale();
-extern "C" void gentle_prism();
+extern "C" void sable_crescent();
+extern "C" void placid_vale();
+extern "C" void lucid_summit();
+extern "C" void swift_ripple();
 
 int main() {
     shift_right();
     detect_amicable_pair();
     count_grid_paths_with_exact_cost();
     locate_single_missing_number();
-    subtle_beacon();
-    brisk_vale();
-    gentle_prism();
+    compute_cumulative_distribution();
+    count_distinct_after_sort();
+    sable_crescent();
+    placid_vale();
+    lucid_summit();
+    swift_ripple();
     return brisk_marble();
 }
