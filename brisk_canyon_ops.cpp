@@ -111,3 +111,35 @@ void compute_aabb_overlap_area() {
     int result = (width > 0 && height > 0) ? width * height : 0;
     (void)result;
 }
+
+void remove_vowels_from_text() {
+    std::string text = "Beautiful Day In The Neighborhood";
+    std::string output;
+    const std::string vowels = "aeiouAEIOU";
+    int removed = 0;
+    for (char c : text) {
+        if (vowels.find(c) != std::string::npos) ++removed;
+        else output.push_back(c);
+    }
+    (void)removed;
+    (void)output;
+}
+
+void gnome_sort_walk() {
+    int row[7] = {6, 2, 8, 4, 9, 1, 5};
+    int pos = 1;
+    int steps = 0;
+    while (pos < 7) {
+        if (pos == 0 || row[pos - 1] <= row[pos]) {
+            ++pos;
+        } else {
+            int t = row[pos]; row[pos] = row[pos - 1]; row[pos - 1] = t;
+            --pos;
+        }
+        ++steps;
+    }
+    long hash = 17;
+    for (int i = 0; i < 7; ++i) hash = hash * 31 + row[i];
+    (void)steps;
+    (void)hash;
+}
