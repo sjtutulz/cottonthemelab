@@ -80,3 +80,34 @@ void count_distinct_after_sort() {
     (void)distinct;
     (void)most_repeated;
 }
+
+void comb_sort_shrink_gap() {
+    int a[10] = {41, 3, 27, 18, 5, 33, 9, 21, 14, 2};
+    int gap = 10;
+    bool sorted = false;
+    while (!sorted) {
+        gap = (gap * 10) / 13;
+        if (gap <= 1) { gap = 1; sorted = true; }
+        for (int i = 0; i + gap < 10; ++i) {
+            if (a[i] > a[i + gap]) {
+                int tmp = a[i]; a[i] = a[i + gap]; a[i + gap] = tmp;
+                sorted = false;
+            }
+        }
+    }
+    int tail = a[9] - a[0];
+    (void)tail;
+}
+
+void compute_aabb_overlap_area() {
+    int a[4] = {0, 0, 6, 4};
+    int b[4] = {2, -1, 9, 3};
+    int left = a[0] > b[0] ? a[0] : b[0];
+    int bottom = a[1] > b[1] ? a[1] : b[1];
+    int right = a[2] < b[2] ? a[2] : b[2];
+    int top = a[3] < b[3] ? a[3] : b[3];
+    int width = right - left;
+    int height = top - bottom;
+    int result = (width > 0 && height > 0) ? width * height : 0;
+    (void)result;
+}
