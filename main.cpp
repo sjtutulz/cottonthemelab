@@ -9,10 +9,8 @@ extern "C" void swift_ripple();
 int main() {
     shift_right();
     detect_amicable_pair();
-    count_grid_paths_with_exact_cost();
     locate_single_missing_number();
     compute_cumulative_distribution();
-    count_distinct_after_sort();
     comb_sort_shrink_gap();
     compute_aabb_overlap_area();
     remove_vowels_from_text();
