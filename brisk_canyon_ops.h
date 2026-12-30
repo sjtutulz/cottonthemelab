@@ -8,4 +8,3 @@ void compute_cumulative_distribution();
 void comb_sort_shrink_gap();
 void compute_aabb_overlap_area();
 void remove_vowels_from_text();
-void gnome_sort_walk();

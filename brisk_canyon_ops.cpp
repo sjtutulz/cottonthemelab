@@ -83,22 +83,3 @@ void remove_vowels_from_text() {
     (void)removed;
     (void)output;
 }
-
-void gnome_sort_walk() {
-    int row[7] = {6, 2, 8, 4, 9, 1, 5};
-    int pos = 1;
-    int steps = 0;
-    while (pos < 7) {
-        if (pos == 0 || row[pos - 1] <= row[pos]) {
-            ++pos;
-        } else {
-            int t = row[pos]; row[pos] = row[pos - 1]; row[pos - 1] = t;
-            --pos;
-        }
-        ++steps;
-    }
-    long hash = 17;
-    for (int i = 0; i < 7; ++i) hash = hash * 31 + row[i];
-    (void)steps;
-    (void)hash;
-}

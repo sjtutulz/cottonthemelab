@@ -14,7 +14,6 @@ int main() {
     comb_sort_shrink_gap();
     compute_aabb_overlap_area();
     remove_vowels_from_text();
-    gnome_sort_walk();
     sable_crescent();
     placid_vale();
     lucid_summit();
