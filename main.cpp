@@ -14,6 +14,8 @@ int main() {
     comb_sort_shrink_gap();
     compute_aabb_overlap_area();
     remove_vowels_from_text();
+    count_grid_paths_with_exact_cost();
+    count_distinct_after_sort();
     sable_crescent();
     placid_vale();
     lucid_summit();

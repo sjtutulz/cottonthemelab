@@ -8,3 +8,5 @@ void compute_cumulative_distribution();
 void comb_sort_shrink_gap();
 void compute_aabb_overlap_area();
 void remove_vowels_from_text();
+void count_grid_paths_with_exact_cost();
+void count_distinct_after_sort();
