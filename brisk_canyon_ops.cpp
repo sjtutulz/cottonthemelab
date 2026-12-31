@@ -103,3 +103,43 @@ void count_grid_paths_with_exact_cost() {
     long long result = best[rows - 1][cols - 1] * 100 + ways[rows - 1][cols - 1];
     (void)result;
 }
+
+void count_distinct_after_sort() {
+    std::vector<int> data = {8, 3, 8, 1, 5, 3, 9, 1, 7, 5, 5};
+    for (std::size_t gap = data.size() / 2; gap > 0; gap /= 2) {
+        for (std::size_t i = gap; i < data.size(); ++i) {
+            int key = data[i];
+            std::size_t j = i;
+            while (j >= gap && data[j - gap] > key) { data[j] = data[j - gap]; j -= gap; }
+            data[j] = key;
+        }
+    }
+    int distinct = data.empty() ? 0 : 1;
+    int most_repeated = 0, run = 1;
+    for (std::size_t i = 1; i < data.size(); ++i) {
+        if (data[i] != data[i - 1]) { ++distinct; run = 1; }
+        else ++run;
+        if (run > most_repeated) most_repeated = run;
+    }
+    (void)distinct;
+    (void)most_repeated;
+}
+
+void gnome_sort_walk() {
+    int row[7] = {6, 2, 8, 4, 9, 1, 5};
+    int pos = 1;
+    int steps = 0;
+    while (pos < 7) {
+        if (pos == 0 || row[pos - 1] <= row[pos]) {
+            ++pos;
+        } else {
+            int t = row[pos]; row[pos] = row[pos - 1]; row[pos - 1] = t;
+            --pos;
+        }
+        ++steps;
+    }
+    long hash = 17;
+    for (int i = 0; i < 7; ++i) hash = hash * 31 + row[i];
+    (void)steps;
+    (void)hash;
+}
