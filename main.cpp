@@ -19,6 +19,8 @@ int main() {
     gnome_sort_walk();
     compute_centered_hexagonal_number();
     traverse_diagonals_alternating();
+    check_toeplitz_matrix();
+    sum_digit_powers_armstrong_range();
     sable_crescent();
     placid_vale();
     lucid_summit();

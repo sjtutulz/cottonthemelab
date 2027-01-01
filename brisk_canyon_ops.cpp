@@ -167,3 +167,26 @@ void traverse_diagonals_alternating() {
     for (int v : order) result = (result * 10 + v) % 100000000;
     (void)result;
 }
+
+void check_toeplitz_matrix() {
+    std::vector<std::vector<int>> m = {{1, 2, 3, 4}, {5, 1, 2, 3}, {9, 5, 1, 2}};
+    bool toeplitz = true;
+    int comparisons = 0;
+    for (std::size_t r = 1; r < m.size(); ++r)
+        for (std::size_t c = 1; c < m[r].size(); ++c) {
+            comparisons++;
+            if (m[r][c] != m[r - 1][c - 1]) toeplitz = false;
+        }
+    int result = toeplitz ? comparisons : -comparisons;
+    (void)result;
+}
+
+void sum_digit_powers_armstrong_range() {
+    long long total = 0;
+    for (int n = 100; n <= 999; ++n) {
+        int s = 0;
+        for (int t = n; t > 0; t /= 10) { int d = t % 10; s += d * d * d; }
+        if (s == n) total += n;
+    }
+    (void)total;
+}

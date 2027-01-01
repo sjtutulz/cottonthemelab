@@ -13,3 +13,5 @@ void count_distinct_after_sort();
 void gnome_sort_walk();
 void compute_centered_hexagonal_number();
 void traverse_diagonals_alternating();
+void check_toeplitz_matrix();
+void sum_digit_powers_armstrong_range();
