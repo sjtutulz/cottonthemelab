@@ -11,3 +11,5 @@ void remove_vowels_from_text();
 void count_grid_paths_with_exact_cost();
 void count_distinct_after_sort();
 void gnome_sort_walk();
+void compute_centered_hexagonal_number();
+void traverse_diagonals_alternating();

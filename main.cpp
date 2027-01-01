@@ -17,6 +17,8 @@ int main() {
     count_grid_paths_with_exact_cost();
     count_distinct_after_sort();
     gnome_sort_walk();
+    compute_centered_hexagonal_number();
+    traverse_diagonals_alternating();
     sable_crescent();
     placid_vale();
     lucid_summit();
